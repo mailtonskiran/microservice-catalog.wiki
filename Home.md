@@ -1,7 +1,7 @@
 # Welcome to the microservice-catalog Windows wiki!
 
 ## Preparation Steps:
-	### PostgreSQL:
+	## ### PostgreSQL:
 	1. Install postgresql in your working machine
 	2. Default installation path in windows OS will be C:\Program Files\PostgreSQL
 	3. Under "C:\Program Files\PostgreSQL\13\data" check for pg_hba.conf file
@@ -26,11 +26,11 @@
 	CSP_IMAGE_SRC=*
 	SERVER_PORT=2080
 
-	### Pull the docker image:
+	## ### Pull the docker image:
 	docker pull tillias/microcatalog
 	[Using docker desktop and enabling WSL2 is one of the options]
 
-	### Java Version:
+	## ### Java Version:
 	Make sure you run Java 11 or above
 
 ## Execution Step:

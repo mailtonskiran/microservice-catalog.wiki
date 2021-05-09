@@ -2,7 +2,7 @@
 
 ## Preparation Steps:
 	## ### PostgreSQL:
-	1. Install postgresql in your working machine
+	1. Install postgresql
 	2. Default installation path in windows OS will be C:\Program Files\PostgreSQL
 	3. Under "C:\Program Files\PostgreSQL\13\data" check for pg_hba.conf file
 	4. Modify the entry "host    all      postgres    127.0.0.1/32     md5" to "host    all      postgres    127.0.0.1/32     trust"
